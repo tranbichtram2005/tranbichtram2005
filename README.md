@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**tranbichtram2005/tranbichtram2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Trâm 👋
 
-Here are some ideas to get you started:
+*Business Information Systems | Business Analyst | System Thinking & Requirement Analysis*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+## About me
+- Final-year Business Information Systems student @ University of Economics Ho Chi Minh City (UEH).
+- Currently working on systems analysis & design — conducting stakeholder interviews, eliciting requirements, modeling with UML, and building UI prototypes in Figma.
+- Also exploring data analytics — from data preprocessing and clustering to uncovering customer insights that support business decisions.
