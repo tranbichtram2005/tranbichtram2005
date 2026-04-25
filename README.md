@@ -9,5 +9,5 @@
 ---
 ## About me
 - Final-year Business Information Systems student @ University of Economics Ho Chi Minh City (UEH).
-- Currently working on systems analysis & design — conducting stakeholder interviews, eliciting requirements, modeling with UML, and building UI prototypes in Figma.
-- Also exploring data analytics — from data preprocessing and clustering to uncovering customer insights that support business decisions.
+- Experienced in systems analysis & design — from stakeholder interviews and requirements elicitation to UML modeling, database design, and UI prototyping in Figma.
+- Also skilled in data analytics — handling data preprocessing, building pipelines, and visualizing insights to support business decisions.
