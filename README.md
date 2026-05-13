@@ -2,7 +2,7 @@
 
 # Hi, I'm Trâm 👋
 
-*Business Information Systems | Business Analyst | System Thinking & Requirement Analysis*
+*Business Information Systems | Business Analyst | Data Analyst | System Thinking & Requirement Analysis*
 
 </div>
 
